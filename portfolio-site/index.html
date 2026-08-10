@@ -239,9 +239,8 @@
   /* ---- Contact ---- */
   .contact{position:relative;border-top:1px solid var(--line);overflow:hidden;
     padding:clamp(70px,14vh,160px) var(--edge) clamp(40px,7vh,70px);text-align:center}
-  .contact::before{content:"";position:absolute;bottom:0;left:50%;transform:translateX(-50%);
-    width:120%;height:140%;
-    background:radial-gradient(ellipse 50% 60% at 50% 100%,rgba(79,124,255,.18),transparent 70%);
+  .contact::before{content:"";position:absolute;inset:0;
+    background:radial-gradient(ellipse 60% 50% at 50% 55%,rgba(79,124,255,.18),transparent 70%);
     pointer-events:none}
   .contact .eyebrow{position:relative;color:var(--ink-dim);margin-bottom:20px;
     font-size:12px;letter-spacing:.28em;text-transform:uppercase}
@@ -315,32 +314,32 @@
        To add/remove clips, copy or delete a whole <div class="vtile">...</div> block. -->
   <div class="vgrid">
 
-    <div class="vtile" data-full="videos/reel01_textured.mp4" data-title="Textured / worn theme">
+    <div class="vtile" data-full="videos/reel04_final.mp4" data-title="Fast teams & Creators">
       <div class="vtile-fallback"></div>
-      <img class="vtile-thumb" src="thumbs/reel01.jpg" alt="Textured / worn theme" loading="lazy">
-      <video class="vtile-video" muted loop playsinline preload="metadata" poster="thumbs/reel01.jpg">
-        <source src="videos/reel01_textured.mp4" type="video/mp4">
+      <img class="vtile-thumb" src="thumbs/reel04.jpg" alt="Fast teams &amp; Creators" loading="lazy">
+      <video class="vtile-video" muted loop playsinline preload="metadata" poster="thumbs/reel04.jpg">
+        <source src="videos/reel04_final.mp4" type="video/mp4">
       </video>
       <div class="vtile-grad"></div>
       <div class="vtile-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
       <div class="vtile-sound" aria-hidden="true">
         <svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 5V4L8 9H4zm11.5 3a4 4 0 0 0-2.5-3.7v7.4A4 4 0 0 0 15.5 12z"/></svg>
       </div>
-      <div class="vtile-body"><div class="vtile-cat">Motion Graphics</div><div class="vtile-title">Textured / worn theme</div></div>
+      <div class="vtile-body"><div class="vtile-cat">Motion Graphics</div><div class="vtile-title">Fast teams &amp; Creators</div></div>
     </div>
 
-    <div class="vtile" data-full="videos/reel02_simple.mp4" data-title="Clean motion reel">
+    <div class="vtile" data-full="videos/reel01_ui.mp4" data-title="Smooth UI Animation">
       <div class="vtile-fallback"></div>
-      <img class="vtile-thumb" src="thumbs/reel02.jpg" alt="Clean motion reel" loading="lazy">
-      <video class="vtile-video" muted loop playsinline preload="metadata" poster="thumbs/reel02.jpg">
-        <source src="videos/reel02_simple.mp4" type="video/mp4">
+      <img class="vtile-thumb" src="thumbs/reel01.jpg" alt="Smooth UI Animation" loading="lazy">
+      <video class="vtile-video" muted loop playsinline preload="metadata" poster="thumbs/reel01.jpg">
+        <source src="videos/reel01_ui.mp4" type="video/mp4">
       </video>
       <div class="vtile-grad"></div>
       <div class="vtile-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
       <div class="vtile-sound" aria-hidden="true">
         <svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 5V4L8 9H4zm11.5 3a4 4 0 0 0-2.5-3.7v7.4A4 4 0 0 0 15.5 12z"/></svg>
       </div>
-      <div class="vtile-body"><div class="vtile-cat">Motion Graphics</div><div class="vtile-title">Clean motion reel</div></div>
+      <div class="vtile-body"><div class="vtile-cat">UI Animation</div><div class="vtile-title">Smooth UI Animation</div></div>
     </div>
 
     <div class="vtile" data-full="videos/reel03_unicorn.mp4" data-title="Unicorn startups reel">
@@ -357,18 +356,18 @@
       <div class="vtile-body"><div class="vtile-cat">Explainer</div><div class="vtile-title">Unicorn startups reel</div></div>
     </div>
 
-    <div class="vtile" data-full="videos/reel04_final.mp4" data-title="Fast teams & Creators">
+    <div class="vtile" data-full="videos/reel02_simple.mp4" data-title="Clean motion reel">
       <div class="vtile-fallback"></div>
-      <img class="vtile-thumb" src="thumbs/reel04.jpg" alt="Fast teams &amp; Creators" loading="lazy">
-      <video class="vtile-video" muted loop playsinline preload="metadata" poster="thumbs/reel04.jpg">
-        <source src="videos/reel04_final.mp4" type="video/mp4">
+      <img class="vtile-thumb" src="thumbs/reel02.jpg" alt="Clean motion reel" loading="lazy">
+      <video class="vtile-video" muted loop playsinline preload="metadata" poster="thumbs/reel02.jpg">
+        <source src="videos/reel02_simple.mp4" type="video/mp4">
       </video>
       <div class="vtile-grad"></div>
       <div class="vtile-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
       <div class="vtile-sound" aria-hidden="true">
         <svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 5V4L8 9H4zm11.5 3a4 4 0 0 0-2.5-3.7v7.4A4 4 0 0 0 15.5 12z"/></svg>
       </div>
-      <div class="vtile-body"><div class="vtile-cat">Motion Graphics</div><div class="vtile-title">Fast teams &amp; Creators</div></div>
+      <div class="vtile-body"><div class="vtile-cat">Motion Graphics</div><div class="vtile-title">Clean motion reel</div></div>
     </div>
 
 
